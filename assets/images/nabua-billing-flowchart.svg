@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 240" width="100%" height="auto">
+  <defs>
+    <pattern id="grid2" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e2e8f0" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="820" height="240" rx="14" fill="#fdfbf7" stroke="#cbd5e1" stroke-width="2" />
+  <rect width="820" height="240" rx="14" fill="url(#grid2)" />
+
+  
+  <g transform="translate(24, 68)">
+    <rect width="148" height="92" rx="14" fill="#002147" />
+    <text x="74" y="38" fill="#d4af37" font-family="Trebuchet MS, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">1. Type Reading</text>
+    <text x="74" y="60" fill="#ffffff" font-family="Trebuchet MS, sans-serif" font-size="11" text-anchor="middle">New vs. Old Meter m³</text>
+  </g>
+
+  <path d="M 176 114 Q 196 104 214 114" fill="none" stroke="#002147" stroke-width="2.5" stroke-linecap="round" />
+  <polygon points="212,108 222,115 210,120" fill="#002147" />
+
+  
+  <g transform="translate(224, 48)">
+    <rect x="26" y="14" width="106" height="106" rx="18" transform="rotate(45 79 67)" fill="#0a3466" stroke="#d4af37" stroke-width="2.5" />
+    <text x="79" y="63" fill="#ffffff" font-family="Trebuchet MS, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Makes Sense?</text>
+    <text x="79" y="80" fill="#d4af37" font-family="Trebuchet MS, sans-serif" font-size="10" text-anchor="middle">(New &gt;= Old)</text>
+  </g>
+
+  
+  <path d="M 303 42 Q 303 25 322 25" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3" />
+  <rect x="326" y="11" width="156" height="26" rx="8" fill="#fee2e2" stroke="#fca5a5" />
+  <text x="404" y="28" fill="#b91c1c" font-family="Trebuchet MS, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">No → Double-Check Meter</text>
+
+  
+  <path d="M 384 114 Q 406 124 426 114" fill="none" stroke="#002147" stroke-width="2.5" stroke-linecap="round" />
+  <polygon points="424,108 434,113 424,120" fill="#002147" />
+  <text x="404" y="103" fill="#15803d" font-family="Trebuchet MS, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Yes</text>
+
+  
+  <g transform="translate(436, 68)">
+    <rect width="162" height="92" rx="14" fill="#002147" />
+    <text x="81" y="38" fill="#d4af37" font-family="Trebuchet MS, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">2. Compute Rate</text>
+    <text x="81" y="60" fill="#ffffff" font-family="Trebuchet MS, sans-serif" font-size="11" text-anchor="middle">Water Tiers + Discounts</text>
+  </g>
+
+  <path d="M 602 114 Q 622 104 640 114" fill="none" stroke="#b45309" stroke-width="2.5" stroke-linecap="round" />
+  <polygon points="638,108 648,115 636,120" fill="#b45309" />
+
+  
+  <g transform="translate(650, 68)">
+    <rect width="144" height="92" rx="14" fill="#f3e5ab" stroke="#d4af37" stroke-width="2.5" />
+    <text x="72" y="38" fill="#002147" font-family="Trebuchet MS, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">3. Save &amp; Print</text>
+    <text x="72" y="60" fill="#1e293b" font-family="Trebuchet MS, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Household Receipt</text>
+  </g>
+</svg>
