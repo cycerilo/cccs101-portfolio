@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
@@ -15,7 +17,7 @@
       </a>
       <nav aria-label="Main Navigation">
         <ul>
-          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="domains.html">Domains</a></li>
@@ -26,74 +28,51 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <span class="hero-badge">CAMARINES SUR POLYTECHNIC COLLEGES • BSCS 1A</span>
-      <h1>Hi, I'm Cyrus — Building Practical Computing Ideas for Nabua</h1>
+      <h1>Welcome to My CCCS 101 E-Portfolio</h1>
       <p>
-        Welcome to my CCCS 101 (Introduction to Computing) e-portfolio. I am <strong>Cyrus Daniel R. Cerilo</strong>, a first-year Computer Science student at CSPC. Here, I share what I have learned so far and two project concepts inspired by real community needs in Nabua: flood monitoring along the Bicol River and faster local utility billing.
+        I am <strong>Cyrus Daniel R. Cerilo</strong>, a first-year Computer Science student at CSPC. This e-portfolio brings together my work across Introduction to Computing—showing how I build semantic websites, break down problems into algorithms and flowcharts, explore how technology serves communities in Nabua, and reflect on responsible computing.
       </p>
       <div class="btn-group">
-        <a href="projects.html" class="btn btn-gold">See My Project Ideas</a>
-        <a href="about.html" class="btn btn-outline">More About Me</a>
+        <a href="projects.html" class="btn btn-gold">Explore My Artifacts</a>
+        <a href="about.html" class="btn btn-outline">About Me</a>
       </div>
     </section>
 
-    <h2 class="section-title">Featured Project Concepts</h2>
-    <div class="grid-2">
-      <article class="card gold-top">
-        <h3>1. Bicol River Flood Level Monitor &amp; SMS Alert</h3>
-        <p>
-          A simple sensor-based setup that checks water levels along the Bicol River in Nabua and sends automatic text alerts to barangay officials and residents when water rises too fast.
-        </p>
-        <div>
-          <span class="tag">Basic IoT</span>
-          <span class="tag">Sensors</span>
-          <span class="tag">Flood Safety</span>
-        </div>
-        <p style="margin-top: 1rem; margin-bottom: 0;">
-          <a href="projects.html#bicol-flood" class="btn btn-gold">View Diagram &amp; Notes</a>
-        </p>
-      </article>
+    <section aria-labelledby="portfolio-highlights">
+      <h2 id="portfolio-highlights" class="section-title">What You Will Find Here</h2>
+      <div class="grid-3">
+        <article class="card gold-top">
+          <h3>Curated Artifacts</h3>
+          <p>
+            Six computing artifacts spanning computational thinking, systems and command-line work, and networking and security—complete with flowcharts, pseudocode, and lessons learned.
+          </p>
+          <a href="projects.html">View Projects &rarr;</a>
+        </article>
 
-      <article class="card gold-top">
-        <h3>2. Nabua Water &amp; Utility Billing System</h3>
-        <p>
-          A step-by-step billing program concept that checks meter readings for typos, computes water rates automatically, and prints clear receipts so households don't deal with manual computation errors.
-        </p>
-        <div>
-          <span class="tag">Flowcharts</span>
-          <span class="tag">Databases</span>
-          <span class="tag">Automation</span>
-        </div>
-        <p style="margin-top: 1rem; margin-bottom: 0;">
-          <a href="projects.html#nabua-billing" class="btn btn-gold">View Flowchart &amp; Notes</a>
-        </p>
-      </article>
-    </div>
+        <article class="card gold-top">
+          <h3>Computing Domains</h3>
+          <p>
+            How computing supports disaster response and healthcare, an accessible benefit-and-risk look at IoT sensors, and a local technology need in Nabua.
+          </p>
+          <a href="domains.html">Read Domains &rarr;</a>
+        </article>
 
-    <h2 class="section-title">What's Inside This Portfolio</h2>
-    <div class="grid-3">
-      <div class="card">
-        <h3>About Me</h3>
-        <p>A quick intro about my life as a BSCS 1A freshman at CSPC and the tools I'm currently learning.</p>
-        <a href="about.html">Read About &rarr;</a>
+        <article class="card gold-top">
+          <h3>Ethics &amp; Growth</h3>
+          <p>
+            First-person reflections on digital citizenship and my progress as a first-year CS student, paired with four concrete commitments I practice online.
+          </p>
+          <a href="reflections.html">Read Reflections &rarr;</a>
+        </article>
       </div>
-      <div class="card">
-        <h3>Computing Domains</h3>
-        <p>My summary of the main topics we studied in CCCS 101—from hardware and binary to networks and data privacy.</p>
-        <a href="domains.html">Read Domains &rarr;</a>
-      </div>
-      <div class="card">
-        <h3>Course Reflections</h3>
-        <p>What stood out to me most in our labs, learning Git and VS Code, and thinking like a programmer.</p>
-        <a href="reflections.html">Read Reflections &rarr;</a>
-      </div>
-    </div>
+    </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges (Nabua, Camarines Sur)</p>
+    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
   </footer>
 </body>
 </html>
