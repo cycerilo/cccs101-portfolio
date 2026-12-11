@@ -1,90 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reflections | Cyrus Daniel R. Cerilo — CCCS 101 E-Portfolio</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CCCS 101 Course Reflections on Digital Citizenship and Computing Growth by Cyrus Daniel R. Cerilo.">
+  <title>Reflections | Cyrus Daniel R. Cerilo</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header>
-    <div class="nav-container">
-      <a href="index.html" class="brand">
-        <span class="brand-title">Cyrus Daniel R. Cerilo</span>
-        <span class="brand-sub">BSCS 1A • CSPC • CCCS 101 E-Portfolio</span>
-      </a>
-      <nav aria-label="Main Navigation">
-        <ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-tag">BSCS 1A • CSPC • CCCS 101 E-Portfolio</span>
+        <a class="brand-name" href="index.html">Cyrus Daniel R. Cerilo</a>
+      </div>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="domains.html">Domains</a></li>
-          <li><a href="reflections.html" class="active" aria-current="page">Reflections</a></li>
+          <li><a href="reflections.html" aria-current="page">Reflections</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="main-content">
-    <div class="page-header">
-      <h1>Ethics &amp; Course Reflections</h1>
-      <p>My personal reflections on digital citizenship and my growth in CCCS 101.</p>
+  <section class="page-banner">
+    <div class="container">
+      <h1>Course Reflections</h1>
+      <p class="lead">Structured reflections on ethical computing, digital citizenship, and my growth as a BSCS 1A student.</p>
     </div>
+  </section>
 
-    <div class="content-with-sidebar">
-      <div>
-        <section id="digital-citizenship" aria-labelledby="citizenship-heading">
-          <h2 id="citizenship-heading" class="section-title">Digital Citizenship &amp; Computing Ethics</h2>
+  <main id="main-content" class="container section">
+    <div class="grid-2">
+      <article id="digital-citizenship" class="card">
+        <h2>1. Digital Citizenship &amp; Ethical Computing</h2>
+        <p><strong>What?</strong> In CCCS 101, I studied responsible digital citizenship, intellectual property, data privacy, and web accessibility while building this portfolio from scratch without relying on external frameworks.</p>
+        <p><strong>So what?</strong> This shifted how I view software development: writing functional code is not enough if a website excludes keyboard users, lacks clear contrast, or mishandles user data. Applying WCAG standards and proper attribution taught me that ethical engineering protects real people.</p>
+        <p><strong>Now what?</strong> Moving forward in my BSCS studies at CSPC, I will run accessibility and validation checks before publishing any project, properly cite all open-source references, and prioritize user privacy in every application I build.</p>
+      </article>
 
-          <article class="reflection">
-            <h3>1. Protecting Privacy and Practicing Honest Attribution</h3>
-            <p>
-              <strong>What?</strong> While building this e-portfolio and completing our cybersecurity checklist in CCCS 101, I had to decide what personal information to publish, how to credit external sources on my Domains page, and how to use AI tools responsibly as a study guide rather than copying answers.
-            </p>
-            <p>
-              <strong>So What?</strong> I realized that publishing sensitive details like a student ID, exact home address, or unverified claims puts both my privacy and credibility at risk. Ethical computing means respecting intellectual property and writing code I can genuinely explain line by line.
-            </p>
-            <p>
-              <strong>Now What?</strong> Going forward, I will keep personal identifiers off public repositories, enable two-factor authentication on my developer accounts, and cite every reference honestly in all future projects.
-            </p>
-          </article>
-        </section>
-
-        <section id="growth" aria-labelledby="growth-heading">
-          <h2 id="growth-heading" class="section-title">Growth as a Computing Student</h2>
-
-          <article class="reflection">
-            <h3>2. From Algorithmic Logic to Validated Web Deployment</h3>
-            <p>
-              <strong>What?</strong> Over this semester, I progressed from designing conditional logic for the Nabua water billing flowchart and pseudocode to managing Git commits, fixing mobile overflow bugs at 320 px, and deploying a six-page website on GitHub Pages.
-            </p>
-            <p>
-              <strong>So What?</strong> At first, terminal errors, broken relative image paths, and crowded mobile layouts felt overwhelming. Learning to isolate issues using browser DevTools and W3C validators showed me that disciplined debugging and clear structure matter more than rushing to finish.
-            </p>
-            <p>
-              <strong>Now What?</strong> Next semester in our programming courses, I will continue planning algorithms with pseudocode first and testing every interface across mobile widths and keyboard navigation before release.
-            </p>
-          </article>
-        </section>
-      </div>
-
-      <aside class="sidebar-box" aria-labelledby="commitments-heading">
-        <h2 id="commitments-heading">My 4 Digital Commitments</h2>
-        <ol>
-          <li><strong>Verify Before Sharing:</strong> Fact-check announcements and news before reposting them online.</li>
-          <li><strong>Protect Account Security:</strong> Use unique passwords and two-factor authentication on all school and coding accounts.</li>
-          <li><strong>Credit All Sources:</strong> Cite references, tools, and open-licensed assets honestly in every project.</li>
-          <li><strong>Build Accessible Pages:</strong> Test keyboard navigation, alt text, and mobile layouts so everyone can use my websites.</li>
-        </ol>
-      </aside>
+      <article id="growth" class="card">
+        <h2>2. First-Year Growth &amp; Problem-Solving</h2>
+        <p><strong>What?</strong> At the start of the semester, breaking down word problems into flowcharts, binary conversions, and structured Git commits felt unfamiliar. Through weekly lab exercises and peer code reviews, I practiced decomposing problems step by step.</p>
+        <p><strong>So what?</strong> Learning to trace pseudocode, isolate CSS layout bugs across mobile viewports, and respond constructively to peer feedback built my confidence as a first-year Computer Science student. Small, tested commits prevented broken builds and made debugging systematic.</p>
+        <p><strong>Now what?</strong> Next semester, I plan to apply this same disciplined workflow—planning logic first, testing edge cases early, and documenting revisions cleanly—as I transition into higher-level programming courses.</p>
+      </article>
     </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Cyrus Daniel R. Cerilo | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
+    </div>
   </footer>
 </body>
 </html>

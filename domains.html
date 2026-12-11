@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Domains | Cyrus Daniel R. Cerilo — CCCS 101 E-Portfolio</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Computing Domains Explored in CCCS 101 by Cyrus Daniel R. Cerilo.">
+  <title>Computing Domains | Cyrus Daniel R. Cerilo</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header>
-    <div class="nav-container">
-      <a href="index.html" class="brand">
-        <span class="brand-title">Cyrus Daniel R. Cerilo</span>
-        <span class="brand-sub">BSCS 1A • CSPC • CCCS 101 E-Portfolio</span>
-      </a>
-      <nav aria-label="Main Navigation">
-        <ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-tag">BSCS 1A • CSPC • CCCS 101 E-Portfolio</span>
+        <a class="brand-name" href="index.html">Cyrus Daniel R. Cerilo</a>
+      </div>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
-          <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+          <li><a href="domains.html" aria-current="page">Domains</a></li>
           <li><a href="reflections.html">Reflections</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -28,117 +29,76 @@
     </div>
   </header>
 
-  <main id="main-content">
-    <div class="page-header">
-      <h1>Computing Domains &amp; Community Impact</h1>
-      <p>How computing is used in real fields, emerging technology risks, and a local need in Nabua.</p>
+  <section class="page-banner">
+    <div class="container">
+      <h1>Computing Domains</h1>
+      <p class="lead">Core fields in Computer Science explored during CCCS 101 and how they connect to my career path.</p>
     </div>
+  </section>
 
-    <div class="content-with-sidebar">
-      <div>
-        <section id="applied-fields" aria-labelledby="fields-heading">
-          <h2 id="fields-heading" class="section-title">1. Applied Computing Fields</h2>
-          <div class="grid-2">
-            <article class="card gold-top">
-              <h3>Disaster Risk Reduction &amp; Early Warning</h3>
-              <p>
-                Weather agencies and local disaster offices use automated rain gauges, satellite maps, and SMS broadcast tools to track typhoons and warn low-lying barangays before floods peak.
-              </p>
-            </article>
-
-            <article class="card gold-top">
-              <h3>Healthcare &amp; Clinic Record Systems</h3>
-              <p>
-                Hospitals and rural health units use electronic patient records and scheduling databases to track vaccinations, check medicine stocks, and reduce waiting lines.
-              </p>
-            </article>
-          </div>
-        </section>
-
-        <section id="emerging-tech" aria-labelledby="emerging-heading">
-          <h2 id="emerging-heading" class="section-title">2. Emerging Technology: IoT Environmental Sensors</h2>
-          <p>
-            Internet of Things (IoT) sensors are small connected devices that measure river levels, rainfall, or soil moisture and send live updates to a dashboard.
-          </p>
-          <div class="table-scroll">
-            <table>
-              <caption>Benefits and Risks of IoT River Monitoring Sensors</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Aspect</th>
-                  <th scope="col">Benefits</th>
-                  <th scope="col">Risks &amp; Challenges</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Community Safety</th>
-                  <td>Gives faster flood warnings so families can evacuate earlier.</td>
-                  <td>False alarms or delayed alerts if sensors are not calibrated.</td>
-                </tr>
-                <tr>
-                  <th scope="row">Connectivity &amp; Power</th>
-                  <td>Runs on small batteries and solar panels in remote riverbanks.</td>
-                  <td>Heavy storm winds or debris can damage hardware and cut signal.</td>
-                </tr>
-                <tr>
-                  <th scope="row">Data Security</th>
-                  <td>Allows disaster officers to view live readings from one screen.</td>
-                  <td>Unsecured devices can be spoofed if default passwords are not changed.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section id="local-needs" aria-labelledby="local-heading">
-          <h2 id="local-heading" class="section-title">3. Local Need in Nabua, Camarines Sur</h2>
-          <article class="card navy-top">
-            <h3>Problem</h3>
-            <p>
-              During heavy typhoons along the Bicol River basin, residents in flood-prone barangays of Nabua often rely on delayed word-of-mouth updates about rising water levels.
-            </p>
-
-            <h3>Who It Affects</h3>
-            <p>
-              Families living near riverbanks and low-lying farms, tricycle drivers, students commuting to school, and barangay disaster response volunteers.
-            </p>
-
-            <h3>How Computing Could Help</h3>
-            <p>
-              Solar-powered ultrasonic water-level sensors installed on local bridges could send automatic water-height updates to a simple web dashboard and trigger SMS alerts when thresholds are reached.
-            </p>
-
-            <h3>One Honest Limitation</h3>
-            <p>
-              Sensors still need regular cleaning after floods, battery replacement, and local budget support—without maintenance, the system would stop working during the next typhoon season.
-            </p>
-          </article>
-        </section>
-      </div>
-
-      <aside class="sidebar-box" aria-labelledby="sources-heading">
-        <h2 id="sources-heading">Sources &amp; References</h2>
+  <main id="main-content" class="container section">
+    <div class="grid-2">
+      <article class="card">
+        <h2>Software Engineering &amp; Web Systems</h2>
+        <p>Software engineering focuses on designing, building, testing, and maintaining reliable applications. In CCCS 101, I applied these principles by structuring semantic HTML5 pages, writing modular CSS, validating against W3C standards, and using Git for version control.</p>
         <ul>
-          <li>
-            <strong>PAGASA:</strong>
-            <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">DOST-PAGASA Flood Forecasting and Warning Services</a>
-          </li>
-          <li>
-            <strong>NIST:</strong>
-            <a href="https://www.nist.gov/itl/applied-cybersecurity/nist-cybersecurity-for-iot-program" target="_blank" rel="noopener noreferrer">NIST Cybersecurity for IoT Program</a>
-          </li>
-          <li>
-            <strong>NDRRMC:</strong>
-            <a href="https://ndrrmc.gov.ph/" target="_blank" rel="noopener noreferrer">National Disaster Risk Reduction and Management Council</a>
-          </li>
+          <li><strong>Key Skills:</strong> Semantic markup, responsive CSS, Git workflows, peer code review.</li>
+          <li><strong>CSPC Connection:</strong> Prepares me for Object-Oriented Programming and Web Systems courses.</li>
         </ul>
-      </aside>
+      </article>
+
+      <article class="card">
+        <h2>Cybersecurity &amp; Information Assurance</h2>
+        <p>Cybersecurity protects systems, networks, and personal data from unauthorized access and digital threats. Studying data privacy, authentication, and safe computing practices showed me why security must be built into software from day one.</p>
+        <ul>
+          <li><strong>Key Skills:</strong> Threat awareness, data privacy hygiene, input validation basics.</li>
+          <li><strong>CSPC Connection:</strong> Builds the foundation for Information Assurance and Security coursework.</li>
+        </ul>
+      </article>
     </div>
+
+    <article class="card" style="margin-top: 1.5rem;">
+      <h2>Domain Comparison Matrix</h2>
+      <div class="table-scroll">
+        <table>
+          <caption>Comparison of Primary Computing Domains Studied in CCCS 101</caption>
+          <thead>
+            <tr>
+              <th scope="col">Domain</th>
+              <th scope="col">Primary Focus</th>
+              <th scope="col">Tools &amp; Concepts Practiced</th>
+              <th scope="col">Target Career Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Software Engineering</th>
+              <td>Building accessible, maintainable applications</td>
+              <td>HTML5, CSS3, Git, W3C Validator, Lighthouse</td>
+              <td>Full-Stack / Frontend Developer</td>
+            </tr>
+            <tr>
+              <th scope="row">Cybersecurity</th>
+              <td>Protecting confidentiality, integrity, and availability</td>
+              <td>Access control, safe browsing, Data Privacy Act awareness</td>
+              <td>Security Analyst / AppSec Engineer</td>
+            </tr>
+            <tr>
+              <th scope="row">Algorithms &amp; Theory</th>
+              <td>Designing efficient step-by-step problem solutions</td>
+              <td>Flowcharts, pseudocode, binary/hex logic, truth tables</td>
+              <td>Systems / Backend Engineer</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
   </main>
 
-  <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Cyrus Daniel R. Cerilo | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
+    </div>
   </footer>
 </body>
 </html>

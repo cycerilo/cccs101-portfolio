@@ -1,83 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | Cyrus Daniel R. Cerilo — CCCS 101 E-Portfolio</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Cyrus Daniel R. Cerilo — BSCS 1A Student at Camarines Sur Polytechnic Colleges.">
+  <title>Contact | Cyrus Daniel R. Cerilo</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header>
-    <div class="nav-container">
-      <a href="index.html" class="brand">
-        <span class="brand-title">Cyrus Daniel R. Cerilo</span>
-        <span class="brand-sub">BSCS 1A • CSPC • CCCS 101 E-Portfolio</span>
-      </a>
-      <nav aria-label="Main Navigation">
-        <ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-tag">BSCS 1A • CSPC • CCCS 101 E-Portfolio</span>
+        <a class="brand-name" href="index.html">Cyrus Daniel R. Cerilo</a>
+      </div>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="domains.html">Domains</a></li>
           <li><a href="reflections.html">Reflections</a></li>
-          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="main-content">
-    <div class="page-header">
-      <h1>Contact</h1>
-      <p>Send feedback on my CCCS 101 e-portfolio or connect with me through my student channels.</p>
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact &amp; Connect</h1>
+      <p class="lead">Reach out for academic collaboration, peer review feedback, or CCCS 101 portfolio inquiries.</p>
     </div>
+  </section>
 
-    <div class="contact-layout">
-      <section class="card gold-top contact-form-section" aria-labelledby="form-heading">
-        <h2 id="form-heading">Send a Message</h2>
-        <form action="#" method="post">
+  <main id="main-content" class="container section">
+    <div class="grid-2">
+      <article class="card">
+        <h2>Send a Message</h2>
+        <form action="mailto:cycerilo@my.cspc.edu.ph" method="post" enctype="text/plain">
           <div class="form-group">
-            <label for="full-name">Full Name</label>
-            <input type="text" id="full-name" name="full_name" placeholder="Juan Dela Cruz" required />
+            <label for="sender-name">Full Name</label>
+            <input id="sender-name" name="name" type="text" required placeholder="Juan Dela Cruz">
           </div>
-
           <div class="form-group">
-            <label for="email-address">Email Address</label>
-            <input type="email" id="email-address" name="email" placeholder="juandelacruz@example.com" required />
+            <label for="sender-email">Email Address</label>
+            <input id="sender-email" name="email" type="email" required placeholder="you@example.com">
           </div>
-
           <div class="form-group">
-            <label for="message-body">Message</label>
-            <textarea id="message-body" name="message" rows="5" placeholder="Write your feedback or question here..." required></textarea>
+            <label for="sender-topic">Subject</label>
+            <select id="sender-topic" name="topic">
+              <option value="peer-review">Peer Review Feedback</option>
+              <option value="collaboration">Project Collaboration</option>
+              <option value="general">General Inquiry</option>
+            </select>
           </div>
-
-          <button type="submit" class="btn btn-gold">Submit Message</button>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" required placeholder="Write your message here..."></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send via Mail Client</button>
         </form>
-      </section>
+      </article>
 
-      <aside class="sidebar-box contact-aside" aria-labelledby="direct-links-heading">
-        <h2 id="direct-links-heading">Direct Links</h2>
-        <p>You can also reach me directly through my CSPC student email or review my source code on GitHub:</p>
-        <ul>
-          <li>
-            <strong>Email:</strong>
-            <a href="mailto:cycerilo@my.cspc.edu.ph">Email Cyrus Daniel R. Cerilo via CSPC Mail</a>
-            <br />
-            <small>Direct address (copy if no mail app is installed): <strong>cycerilo@my.cspc.edu.ph</strong></small>
-          </li>
-          <li>
-            <strong>GitHub:</strong>
-            <a href="https://github.com/cycerilo" target="_blank" rel="noopener noreferrer">View my GitHub profile (cycerilo)</a>
-          </li>
-        </ul>
+      <aside class="card">
+        <h2>Direct Contact Details</h2>
+        <p><strong>Student:</strong> Cyrus Daniel R. Cerilo</p>
+        <p><strong>Program &amp; Section:</strong> BS Computer Science — 1A</p>
+        <p><strong>Institution:</strong> Camarines Sur Polytechnic Colleges (Nabua, Camarines Sur)</p>
+        <p><strong>Email:</strong> <a href="mailto:cycerilo@my.cspc.edu.ph">cycerilo@my.cspc.edu.ph</a><br>
+        <small>If no default mail app is installed on your device, copy the plain-text address: <strong>cycerilo@my.cspc.edu.ph</strong></small></p>
+        <p><strong>GitHub Profile:</strong> <a href="https://github.com/cycerilo" target="_blank" rel="noopener">github.com/cycerilo</a></p>
+        <p><strong>Live Portfolio:</strong> <a href="https://cycerilo.github.io/cccs101-portfolio/" target="_blank" rel="noopener">cycerilo.github.io/cccs101-portfolio</a></p>
       </aside>
     </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Cyrus Daniel R. Cerilo | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
+    </div>
   </footer>
 </body>
 </html>
