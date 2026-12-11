@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
@@ -19,43 +21,66 @@
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="domains.html">Domains</a></li>
-          <li><a href="reflections.html" class="active">Reflections</a></li>
+          <li><a href="reflections.html" class="active" aria-current="page">Reflections</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <div class="page-header">
-      <h1>Course Reflections</h1>
-      <p>Personal insights and technical growth from CCCS 101: Introduction to Computing.</p>
+      <h1>Ethics &amp; Course Reflections</h1>
+      <p>My personal reflections on digital citizenship and my growth in CCCS 101.</p>
     </div>
 
-    <article class="card gold-top" style="margin-bottom: 1.5rem;">
-      <h2>From Using Technology to Engineering Solutions</h2>
-      <p>
-        Before taking CCCS 101, I viewed computers primarily through the applications on the screen. Learning how hardware components, operating systems, number systems, and network protocols interact changed how I analyze everyday problems. When designing the Bicol River telemetry concept, I realized that hardware sensors are only as useful as the reliability of the network link and the clarity of the alert interface.
-      </p>
-    </article>
+    <div class="content-with-sidebar">
+      <div>
+        <section aria-labelledby="reflections-heading">
+          <h2 id="reflections-heading" class="section-title">Course Reflections</h2>
 
-    <article class="card" style="margin-bottom: 1.5rem;">
-      <h2>Discipline Through Version Control (Git &amp; GitHub)</h2>
-      <p>
-        Building this e-portfolio using Git Bash, VS Code, and GitHub taught me professional software engineering habits early in my freshman year. Tracking changes with atomic commits, organizing directories cleanly, and maintaining semantic HTML/CSS structure showed me how real development teams collaborate without losing work.
-      </p>
-    </article>
+          <article class="reflection">
+            <h3>1. Digital Citizenship, Privacy, and Responsible Computing</h3>
+            <p>
+              <strong>What?</strong> In CCCS 101, we studied cybersecurity habits, data privacy, and proper attribution when using code or media online.
+            </p>
+            <p>
+              <strong>So What?</strong> Before this class, I thought building a website or app was only about making it look good and run without errors. I realized that careless coding—like exposing personal data, reusing weak passwords, or copying images without credit—can harm real users and violate academic honesty.
+            </p>
+            <p>
+              <strong>Now What?</strong> Going forward, I will always turn on two-factor authentication on my developer accounts, credit external sources properly, and check privacy and accessibility before publishing any project.
+            </p>
+          </article>
 
-    <article class="card">
-      <h2>Ethical Responsibility in Local Computing</h2>
-      <p>
-        Whether handling household water billing records in Nabua or broadcasting flood warnings during emergencies, computing systems carry real human impact. Accurate validation logic, system uptime, and respect for user data privacy are not optional extras—they are core responsibilities of every Computer Science practitioner.
-      </p>
-    </article>
+          <article class="reflection">
+            <h3>2. My Growth as a First-Year Computer Science Student</h3>
+            <p>
+              <strong>What?</strong> Over the semester, I went from solving binary conversions and drawing flowcharts on paper to using Git Bash and building a six-page semantic website.
+            </p>
+            <p>
+              <strong>So What?</strong> At first, command-line errors and CSS layout bugs felt frustrating, especially when testing on small mobile screens. Breaking problems into smaller steps and validating my code taught me that good programming is mostly patient debugging and clear structure.
+            </p>
+            <p>
+              <strong>Now What?</strong> Next semester in our programming courses, I will keep writing pseudocode and trace tables before coding and use Git commits regularly to track my progress.
+            </p>
+          </article>
+        </section>
+      </div>
+
+      <aside class="sidebar-box" aria-labelledby="commitments-heading">
+        <h2 id="commitments-heading">My 4 Digital Commitments</h2>
+        <ol>
+          <li><strong>Verify Before Sharing:</strong> Fact-check announcements and news before reposting them online.</li>
+          <li><strong>Protect Account Security:</strong> Use unique passwords and two-factor authentication on all school and coding accounts.</li>
+          <li><strong>Credit All Sources:</strong> Cite references, tools, and open-licensed assets honestly in every project.</li>
+          <li><strong>Build Accessible Pages:</strong> Test keyboard navigation, alt text, and mobile layouts so everyone can use my websites.</li>
+        </ol>
+      </aside>
+    </div>
   </main>
 
   <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges (Nabua, Camarines Sur)</p>
+    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
   </footer>
 </body>
 </html>
