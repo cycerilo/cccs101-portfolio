@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
@@ -20,54 +22,60 @@
           <li><a href="projects.html">Projects</a></li>
           <li><a href="domains.html">Domains</a></li>
           <li><a href="reflections.html">Reflections</a></li>
-          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <div class="page-header">
-      <h1>Contact Me</h1>
-      <p>Feel free to reach out if you have questions or feedback about my CCCS 101 e-portfolio.</p>
+      <h1>Contact</h1>
+      <p>Send feedback on my CCCS 101 e-portfolio or connect with me through my student channels.</p>
     </div>
 
-    <div class="grid-2">
-      <section class="card gold-top">
-        <h2>Student Details</h2>
-        <ul>
-          <li><strong>Name:</strong> Cyrus Daniel R. Cerilo</li>
-          <li><strong>Course &amp; Section:</strong> BSCS 1A</li>
-          <li><strong>School:</strong> Camarines Sur Polytechnic Colleges (CSPC)</li>
-          <li><strong>Location:</strong> Nabua, Camarines Sur</li>
-          <li><strong>School Email:</strong> <a href="mailto:cycerilo@my.cspc.edu.ph">cycerilo@my.cspc.edu.ph</a></li>
-          <li><strong>GitHub:</strong> <a href="https://github.com/cycerilo" target="_blank" rel="noopener">github.com/cycerilo</a></li>
-        </ul>
-      </section>
+    <div class="contact-layout">
+      <section class="card gold-top contact-form-section" aria-labelledby="form-heading">
+        <h2 id="form-heading">Send a Message</h2>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full_name" placeholder="Juan Dela Cruz" required />
+          </div>
 
-      <section class="card">
-        <h2>Send a Quick Message</h2>
-        <form action="mailto:cycerilo@my.cspc.edu.ph" method="post" enctype="text/plain">
           <div class="form-group">
-            <label for="sender-name">Your Name</label>
-            <input type="text" id="sender-name" name="name" placeholder="Juan Dela Cruz" required />
+            <label for="email-address">Email Address</label>
+            <input type="email" id="email-address" name="email" placeholder="juandelacruz@example.com" required />
           </div>
+
           <div class="form-group">
-            <label for="sender-email">Your Email</label>
-            <input type="email" id="sender-email" name="email" placeholder="juan@example.com" required />
+            <label for="message-body">Message</label>
+            <textarea id="message-body" name="message" rows="5" placeholder="Write your feedback or question here..." required></textarea>
           </div>
-          <div class="form-group">
-            <label for="sender-msg">Message</label>
-            <textarea id="sender-msg" name="message" rows="4" placeholder="Type your message here..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-gold">Send Message</button>
+
+          <button type="submit" class="btn btn-gold">Submit Message</button>
         </form>
       </section>
+
+      <aside class="sidebar-box contact-aside" aria-labelledby="direct-links-heading">
+        <h2 id="direct-links-heading">Direct Links</h2>
+        <p>You can also reach me directly through my CSPC student email or review my source code on GitHub:</p>
+        <ul>
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:cycerilo@my.cspc.edu.ph">Email Cyrus Daniel R. Cerilo via CSPC Mail</a>
+          </li>
+          <li>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/cycerilo" target="_blank" rel="noopener noreferrer">View my GitHub profile (cycerilo)</a>
+          </li>
+        </ul>
+      </aside>
     </div>
   </main>
 
   <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges (Nabua, Camarines Sur)</p>
+    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
   </footer>
 </body>
 </html>
