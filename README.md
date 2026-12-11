@@ -1,10 +1,15 @@
 # CCCS 101 E-Portfolio — Cyrus Daniel R. Cerilo
 
-Web-based academic e-portfolio for **CCCS 101: Introduction to Computing** (BSCS 1A, Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur).
+- **Student:** Cyrus Daniel R. Cerilo (BSCS 1A)
+- **Institution:** Camarines Sur Polytechnic Colleges (CSPC)
+- **Course:** CCCS 101 — Introduction to Computing
+- **Live Site:** https://cycerilo.github.io/cccs101-portfolio/
 
-## Highlights
-- **Theme:** CSPC Navy Blue & Gold (`#002147` & `#D4AF37`)
-- **Projects Documented:**
-  - *Bicol River Basin Flood Telemetry & Early Warning System* (Nabua, Camarines Sur)
-  - *Nabua Municipal Water & Utility Billing Automation System*
-- **Pages:** Home (`index.html`), About (`about.html`), Projects (`projects.html`), Computing Domains (`domains.html`), Reflections (`reflections.html`), and Contact (`contact.html`).
+## Site Structure
+- `index.html` — Home overview and navigation to all portfolio sections
+- `about.html` — Academic profile, description list, and technical skills
+- `projects.html` — Six computing artifacts with flowcharts, pseudocode, and midterm PDF
+- `domains.html` — Applied computing fields, IoT benefits/risks table, and local need in Nabua
+- `reflections.html` — *What / So What / Now What* reflections and four digital commitments
+- `contact.html` — Accessible contact form and student links
+- `css/style.css` — Shared design tokens, skip link, and mobile-responsive rules
