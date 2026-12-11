@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Home | Cyrus Daniel R. Cerilo — CCCS 101 E-Portfolio</title>
+  <title>About | Cyrus Daniel R. Cerilo — CCCS 101 E-Portfolio</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -17,8 +17,8 @@
       </a>
       <nav aria-label="Main Navigation">
         <ul>
-          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
-          <li><a href="about.html">About</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="domains.html">Domains</a></li>
           <li><a href="reflections.html">Reflections</a></li>
@@ -29,46 +29,65 @@
   </header>
 
   <main id="main-content">
-    <section class="hero">
-      <span class="hero-badge">CAMARINES SUR POLYTECHNIC COLLEGES • BSCS 1A</span>
-      <h1>Welcome to My CCCS 101 E-Portfolio</h1>
-      <p>
-        I am <strong>Cyrus Daniel R. Cerilo</strong>, a first-year Computer Science student at CSPC. This e-portfolio brings together my work across Introduction to Computing—showing how I build semantic websites, break down problems into algorithms and flowcharts, explore how technology serves communities in Nabua, and reflect on responsible computing.
-      </p>
-      <div class="btn-group">
-        <a href="projects.html" class="btn btn-gold">Explore My Artifacts</a>
-        <a href="about.html" class="btn btn-outline">About Me</a>
+    <div class="page-header">
+      <h1>About Me</h1>
+      <p>My background, academic profile, and the computing skills I am building at CSPC.</p>
+    </div>
+
+    <div class="content-with-sidebar">
+      <div>
+        <section class="card gold-top" aria-labelledby="profile-heading">
+          <div class="profile-flex">
+            <img
+              src="assets/images/avatar.png"
+              alt="Portrait photo of Cyrus Daniel R. Cerilo"
+              width="240"
+              height="240"
+              class="profile-avatar"
+            />
+            <div class="profile-details">
+              <h2 id="profile-heading">Cyrus Daniel R. Cerilo</h2>
+              <p>
+                I am a first-year Bachelor of Science in Computer Science student at Camarines Sur Polytechnic Colleges. Growing up in Nabua, I saw how heavy typhoons affect communities along the Bicol River and how manual paperwork slows down local services. I chose Computer Science to learn how to design clear, reliable software that solves everyday problems responsibly.
+              </p>
+            </div>
+          </div>
+
+          <dl class="info-list">
+            <dt>Program</dt>
+            <dd>Bachelor of Science in Computer Science (BSCS)</dd>
+            <dt>Year and Section</dt>
+            <dd>1st Year — BSCS 1A</dd>
+            <dt>Institution</dt>
+            <dd>Camarines Sur Polytechnic Colleges (CSPC)</dd>
+            <dt>Hometown</dt>
+            <dd>Nabua, Camarines Sur</dd>
+            <dt>Academic Interests</dt>
+            <dd>Algorithms, Web Standards, IoT Flood Monitoring, and Cybersecurity</dd>
+          </dl>
+        </section>
+
+        <section class="card navy-top card-spaced" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Technical Skills Developed in CCCS 101</h2>
+          <ul>
+            <li><strong>Semantic HTML5 &amp; Accessible CSS3:</strong> Building multi-page sites with skip links, landmarks, design tokens, and responsive mobile layouts.</li>
+            <li><strong>Computational Thinking:</strong> Breaking problems into sub-tasks using variable dictionaries, pseudocode, flowcharts, and step-by-step trace tables.</li>
+            <li><strong>Version Control with Git &amp; GitHub:</strong> Tracking edits with conventional commits, tagging releases, and deploying via GitHub Pages.</li>
+            <li><strong>Computing Fundamentals:</strong> Mapping hardware generations, binary/hexadecimal number systems, and ACM/IEEE computing disciplines.</li>
+          </ul>
+        </section>
       </div>
-    </section>
 
-    <section aria-labelledby="portfolio-highlights">
-      <h2 id="portfolio-highlights" class="section-title">What You Will Find Here</h2>
-      <div class="grid-3">
-        <article class="card gold-top">
-          <h3>Curated Artifacts</h3>
-          <p>
-            Six computing artifacts spanning computational thinking, systems and command-line work, and networking and security—complete with flowcharts, pseudocode, and lessons learned.
-          </p>
-          <a href="projects.html">View Projects &rarr;</a>
-        </article>
-
-        <article class="card gold-top">
-          <h3>Computing Domains</h3>
-          <p>
-            How computing supports disaster response and healthcare, an accessible benefit-and-risk look at IoT sensors, and a local technology need in Nabua.
-          </p>
-          <a href="domains.html">Read Domains &rarr;</a>
-        </article>
-
-        <article class="card gold-top">
-          <h3>Ethics &amp; Growth</h3>
-          <p>
-            First-person reflections on digital citizenship and my progress as a first-year CS student, paired with four concrete commitments I practice online.
-          </p>
-          <a href="reflections.html">Read Reflections &rarr;</a>
-        </article>
-      </div>
-    </section>
+      <aside class="sidebar-box" aria-labelledby="goals-heading">
+        <h2 id="goals-heading">Quick Facts &amp; Goals</h2>
+        <ul>
+          <li><strong>Course:</strong> CCCS 101 — Introduction to Computing</li>
+          <li><strong>Next Goal:</strong> Apply structured programming logic in C and Python courses next semester.</li>
+          <li><strong>Community Focus:</strong> Build lightweight web and sensor tools tailored for Rinconada towns.</li>
+          <li><strong>Coding Habit:</strong> Validate HTML/CSS and test layouts on 320 px mobile screens before publishing.</li>
+        </ul>
+      </aside>
+    </div>
   </main>
 
   <footer>
