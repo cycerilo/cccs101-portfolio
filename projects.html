@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
@@ -17,7 +19,7 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
           <li><a href="domains.html">Domains</a></li>
           <li><a href="reflections.html">Reflections</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -26,57 +28,150 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <div class="page-header">
-      <h1>My Project Concepts</h1>
-      <p>Two practical system designs I planned for Nabua using the concepts we learned in CCCS 101.</p>
+      <h1>Projects &amp; Artifacts</h1>
+      <p>Six outputs I made in CCCS 101 showing my problem-solving steps and what I learned.</p>
     </div>
 
-    <section id="bicol-flood" class="card gold-top" style="margin-bottom: 2rem;">
-      <h2>Project 1: Bicol River Flood Level Monitor &amp; SMS Alert</h2>
-      <p>
-        <strong>The Problem:</strong> During heavy rains and typhoons, water levels in the Bicol River can rise quickly. When barangays rely only on manual checking or delayed updates, families near low-lying areas in Nabua get less time to prepare or evacuate.
-      </p>
-      <p>
-        <strong>My Idea:</strong> Put an ultrasonic water-level sensor on a bridge or riverbank post connected to a small microcontroller (like an ESP32) with a solar panel. Every few minutes, it sends the water height to a simple dashboard and automatically sends SMS warnings when water reaches Yellow, Orange, or Red alert levels.
-      </p>
+    <section id="computational-thinking" aria-labelledby="ct-heading">
+      <h2 id="ct-heading" class="section-title">1. Computational Thinking &amp; Algorithms</h2>
+      <div class="grid-2">
+        <article class="card gold-top">
+          <h3>Artifact 1: Nabua Water Billing Algorithm</h3>
+          <p class="artifact-meta">Week 6 • Flowchart and Pseudocode</p>
+          <p>
+            I created a flowchart and pseudocode to compute monthly residential water bills in Nabua using tiered rates, senior discounts, and late fees.
+          </p>
+          <figure>
+            <img
+              src="assets/images/nabua-billing-flowchart.svg"
+              alt="Flowchart of water consumption input, rate checks, discount check, and final bill output"
+              width="520"
+              height="320"
+            />
+            <figcaption>Flowchart for computing residential water bills in Nabua.</figcaption>
+          </figure>
+          <pre><code>START
+  INPUT cubic_meters, is_senior, is_late
+  IF cubic_meters &lt;= 10 THEN
+    bill = 180.00
+  ELSE
+    bill = 180.00 + ((cubic_meters - 10) * 22.50)
+  END IF
+  IF is_senior == TRUE AND cubic_meters &lt;= 30 THEN
+    bill = bill * 0.95
+  END IF
+  IF is_late == TRUE THEN
+    bill = bill * 1.10
+  END IF
+  OUTPUT bill
+END</code></pre>
+          <p><strong>What I Learned:</strong> Checking edge values like 10 and 30 cubic meters in a trace table helped me catch wrong calculations early.</p>
+          <span class="tag">Decomposition</span>
+          <span class="tag">Pseudocode</span>
+        </article>
 
-      <div class="diagram-box">
-        <img src="assets/images/bicol-flood-architecture.svg" alt="System diagram showing sensor node, cellular gateway, server, and SMS alerts for Bicol River" />
-        <p class="diagram-caption">Figure 1. How water-level readings travel from the river sensor to the alert system.</p>
+        <article class="card gold-top">
+          <h3>Artifact 2: Midterm Problem-Solving Portfolio</h3>
+          <p class="artifact-meta">Week 9 • Midterm PDF Output</p>
+          <p>
+            My compiled midterm activity with binary-to-hexadecimal conversions, truth tables, variable lists, and step-by-step algorithm traces.
+          </p>
+          <p>
+            <a href="assets/docs/midterm-project.pdf" class="btn btn-navy" target="_blank" rel="noopener noreferrer">View Midterm PDF</a>
+          </p>
+          <p><strong>What I Learned:</strong> Writing clear variable names and showing every conversion step makes it easier to check my own work.</p>
+          <span class="tag">Binary &amp; Hex</span>
+          <span class="tag">Truth Tables</span>
+        </article>
       </div>
-
-      <ul>
-        <li><strong>Input:</strong> Ultrasonic sensor measures the distance to the water surface every 5 minutes.</li>
-        <li><strong>Processing:</strong> Microcontroller checks the reading and sends the data over cellular/GSM signal.</li>
-        <li><strong>Output:</strong> Updates the monitoring screen and texts local officials if the water crosses danger levels.</li>
-      </ul>
     </section>
 
-    <section id="nabua-billing" class="card gold-top">
-      <h2>Project 2: Nabua Water &amp; Utility Billing System</h2>
-      <p>
-        <strong>The Problem:</strong> Writing down meter readings on paper and calculating bills by hand takes a lot of time and can easily lead to small math or encoding mistakes.
-      </p>
-      <p>
-        <strong>My Idea:</strong> A straightforward billing program where the encoder enters the current meter reading, and the system automatically checks if the number makes sense (for example, not lower than last month's reading), calculates the tiered water rate plus senior/PWD discounts, and saves the receipt in a database.
-      </p>
+    <section id="systems-cli" aria-labelledby="sys-heading">
+      <h2 id="sys-heading" class="section-title">2. Systems &amp; Command-Line Workflows</h2>
+      <div class="grid-2">
+        <article class="card navy-top">
+          <h3>Artifact 3: Git CLI &amp; Portfolio Website Setup</h3>
+          <p class="artifact-meta">Week 13–14 • Command-Line &amp; HTML/CSS</p>
+          <p>
+            I used Git Bash commands to organize my project folders, save small commits with clear messages, and publish this six-page website on GitHub Pages.
+          </p>
+          <pre><code>mkdir -p cccs101-portfolio/css cccs101-portfolio/assets/images
+git init
+git add css/style.css
+git commit -m "style: add base CSS variables and layout"</code></pre>
+          <p><strong>What I Learned:</strong> Small, frequent commits make it easy to undo mistakes without losing the rest of my code.</p>
+          <span class="tag">Git Bash</span>
+          <span class="tag">HTML5 &amp; CSS3</span>
+        </article>
 
-      <div class="diagram-box">
-        <img src="assets/images/nabua-billing-flowchart.svg" alt="Flowchart showing meter reading input, validation check, rate calculation, and receipt output" />
-        <p class="diagram-caption">Figure 2. Step-by-step logic for checking meter readings and computing a household bill.</p>
+        <article class="card navy-top">
+          <h3>Artifact 4: Computing Disciplines Concept Map</h3>
+          <p class="artifact-meta">Week 3 • SVG Diagram</p>
+          <p>
+            A visual diagram comparing Computer Science, IT, Information Systems, Computer Engineering, and Software Engineering.
+          </p>
+          <figure>
+            <img
+              src="assets/images/computing-domains-map.svg"
+              alt="Concept map connecting Computer Science to IT, IS, Computer Engineering, and Software Engineering"
+              width="520"
+              height="320"
+            />
+            <figcaption>Overview of the five major computing disciplines.</figcaption>
+          </figure>
+          <p><strong>What I Learned:</strong> Each computing degree focuses on a different layer, from hardware circuits to algorithms and business systems.</p>
+          <span class="tag">CS vs IT</span>
+          <span class="tag">System Layers</span>
+        </article>
       </div>
+    </section>
 
-      <ul>
-        <li><strong>Input Check:</strong> Flags negative usage or sudden unrealistic spikes so someone can double-check the meter.</li>
-        <li><strong>Rate Formula:</strong> Applies the base rate for the first 10 cubic meters and adds extra charges per tier above that.</li>
-        <li><strong>Record Keeping:</strong> Saves each bill with a date and status (Paid/Unpaid) so past records are easy to look up.</li>
-      </ul>
+    <section id="networking-security" aria-labelledby="net-heading">
+      <h2 id="net-heading" class="section-title">3. Networking &amp; Digital Security</h2>
+      <div class="grid-2">
+        <article class="card gold-top">
+          <h3>Artifact 5: Bicol River Flood Sensor Diagram</h3>
+          <p class="artifact-meta">Week 11 • Network Data Flow</p>
+          <p>
+            A simple network diagram showing how river water-level sensors in Nabua send readings to a local monitoring server and SMS alert system.
+          </p>
+          <figure>
+            <img
+              src="assets/images/bicol-flood-architecture.svg"
+              alt="Diagram showing river sensors sending water level data to a gateway, server, and barangay alert phones"
+              width="520"
+              height="320"
+            />
+            <figcaption>Data flow from river sensors to barangay flood alerts.</figcaption>
+          </figure>
+          <p><strong>What I Learned:</strong> Disaster warning networks need backup power and low-power radio links when mobile data goes down during storms.</p>
+          <span class="tag">IoT Sensors</span>
+          <span class="tag">Networking</span>
+        </article>
+
+        <article class="card gold-top">
+          <h3>Artifact 6: Student Account Security Checklist</h3>
+          <p class="artifact-meta">Week 12 • Cybersecurity Practice</p>
+          <p>
+            A personal security checklist I applied to protect my GitHub account, student email, and social media accounts from phishing and weak passwords.
+          </p>
+          <pre><code>My Security Habits:
+- Use different strong passwords for every account
+- Turn on Two-Factor Authentication (2FA)
+- Check website URLs before logging in
+- Keep personal tokens out of public GitHub repos</code></pre>
+          <p><strong>What I Learned:</strong> Turning on 2FA and checking links carefully prevents most common student account hacks.</p>
+          <span class="tag">2FA</span>
+          <span class="tag">Online Safety</span>
+        </article>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges (Nabua, Camarines Sur)</p>
+    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
   </footer>
 </body>
 </html>
