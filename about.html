@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
@@ -16,7 +18,7 @@
       <nav aria-label="Main Navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="domains.html">Domains</a></li>
           <li><a href="reflections.html">Reflections</a></li>
@@ -26,65 +28,70 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <div class="page-header">
       <h1>About Me</h1>
-      <p>Getting started in Computer Science as a BSCS 1A freshman at CSPC.</p>
+      <p>My background, academic profile, and the computing skills I am building at CSPC.</p>
     </div>
 
-    <div class="grid-2">
-      <section class="card gold-top">
-        <h2>Who I Am</h2>
-        <p>
-          Hi! I'm <strong>Cyrus Daniel R. Cerilo</strong>, a first-year Bachelor of Science in Computer Science (<strong>BSCS 1A</strong>) student at <strong>Camarines Sur Polytechnic Colleges (CSPC)</strong> in Nabua, Camarines Sur.
-        </p>
-        <p>
-          Living here in Rinconada, we all know how stressful typhoon season can get when the Bicol River rises, and how long it takes when local offices still rely on paper records. I chose Computer Science because I want to learn how to build simple, useful programs that solve everyday problems right here in our community.
-        </p>
-      </section>
+    <div class="content-with-sidebar">
+      <div>
+        <section class="card gold-top" aria-labelledby="profile-heading">
+          <div class="profile-flex">
+            <img
+              src="assets/images/cyrus-avatar.svg"
+              alt="Illustrated avatar of Cyrus Daniel R. Cerilo wearing glasses with a BSCS 1A badge"
+              width="240"
+              height="240"
+              class="profile-avatar"
+            />
+            <div class="profile-details">
+              <h2 id="profile-heading">Cyrus Daniel R. Cerilo</h2>
+              <p>
+                I am a first-year Bachelor of Science in Computer Science student at Camarines Sur Polytechnic Colleges. Growing up in Nabua, I saw how heavy typhoons affect communities along the Bicol River and how manual paperwork slows down local services. I chose Computer Science to learn how to design clear, reliable software that solves everyday problems responsibly.
+              </p>
+            </div>
+          </div>
 
-      <section class="card">
-        <h2>Skills &amp; Tools I'm Learning</h2>
+          <dl class="info-list">
+            <dt>Program</dt>
+            <dd>Bachelor of Science in Computer Science (BSCS)</dd>
+            <dt>Year and Section</dt>
+            <dd>1st Year — BSCS 1A</dd>
+            <dt>Institution</dt>
+            <dd>Camarines Sur Polytechnic Colleges (CSPC)</dd>
+            <dt>Hometown</dt>
+            <dd>Nabua, Camarines Sur</dd>
+            <dt>Academic Interests</dt>
+            <dd>Algorithms, Web Standards, IoT Flood Monitoring, and Cybersecurity</dd>
+          </dl>
+        </section>
+
+        <section class="card navy-top card-spaced" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Technical Skills Developed in CCCS 101</h2>
+          <ul>
+            <li><strong>Semantic HTML5 &amp; Accessible CSS3:</strong> Building multi-page sites with skip links, landmarks, design tokens, and responsive mobile layouts.</li>
+            <li><strong>Computational Thinking:</strong> Breaking problems into sub-tasks using variable dictionaries, pseudocode, flowcharts, and step-by-step trace tables.</li>
+            <li><strong>Version Control with Git &amp; GitHub:</strong> Tracking edits with conventional commits, tagging releases, and deploying via GitHub Pages.</li>
+            <li><strong>Computing Fundamentals:</strong> Mapping hardware generations, binary/hexadecimal number systems, and ACM/IEEE computing disciplines.</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="sidebar-box" aria-labelledby="goals-heading">
+        <h2 id="goals-heading">Quick Facts &amp; Goals</h2>
         <ul>
-          <li><strong>Web Basics:</strong> Writing clean HTML5 pages, styling with CSS3, and making simple SVG diagrams</li>
-          <li><strong>Programming Logic:</strong> Breaking problems into flowcharts, pseudocode, and starter Python/C code</li>
-          <li><strong>Developer Tools:</strong> Using VS Code, Git Bash, and GitHub to save and back up my school projects</li>
-          <li><strong>CS Fundamentals:</strong> Binary/hexadecimal conversions, basic hardware parts, and simple database tables</li>
+          <li><strong>Course:</strong> CCCS 101 — Introduction to Computing</li>
+          <li><strong>Next Goal:</strong> Apply structured programming logic in C and Python courses next semester.</li>
+          <li><strong>Community Focus:</strong> Build lightweight web and sensor tools tailored for Rinconada towns.</li>
+          <li><strong>Coding Habit:</strong> Validate HTML/CSS and test layouts on 320 px mobile screens before publishing.</li>
         </ul>
-      </section>
+      </aside>
     </div>
-
-    <h2 class="section-title">My First-Year Progress</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>Term</th>
-          <th>Class / Activity</th>
-          <th>What I Learned</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1st Sem (Start)</td>
-          <td>CCCS 101 — Computing Foundations</td>
-          <td>How computers process binary data, CPU and RAM roles, and history of computing</td>
-        </tr>
-        <tr>
-          <td>1st Sem (Midterm)</td>
-          <td>Logic, Flowcharts &amp; Number Systems</td>
-          <td>Writing step-by-step algorithms and converting between binary, decimal, and hex</td>
-        </tr>
-        <tr>
-          <td>1st Sem (Finals)</td>
-          <td>CCCS 101 Web E-Portfolio</td>
-          <td>Building a multi-page HTML/CSS site, pushing to GitHub, and planning local system concepts</td>
-        </tr>
-      </tbody>
-    </table>
   </main>
 
   <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges (Nabua, Camarines Sur)</p>
+    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
   </footer>
 </body>
 </html>
