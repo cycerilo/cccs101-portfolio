@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Computing Domains | Cyrus Daniel R. Cerilo — CCCS 101 E-Portfolio</title>
+  <title>Domains | Cyrus Daniel R. Cerilo — CCCS 101 E-Portfolio</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
@@ -18,7 +20,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
-          <li><a href="domains.html" class="active">Domains</a></li>
+          <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
           <li><a href="reflections.html">Reflections</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -26,50 +28,117 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <div class="page-header">
-      <h1>Computing Domains</h1>
-      <p>How the main topics we covered in CCCS 101 connect together in real-world systems.</p>
+      <h1>Computing Domains &amp; Community Impact</h1>
+      <p>How computing is used in real fields, emerging technology risks, and a local need in Nabua.</p>
     </div>
 
-    <div class="diagram-box" style="margin-bottom: 2rem;">
-      <img src="assets/images/computing-domains-map.svg" alt="Diagram connecting Hardware, Software, Networks, Data, and Ethics" />
-      <p class="diagram-caption">Figure 3. The five core areas of computing we studied in CCCS 101.</p>
-    </div>
+    <div class="content-with-sidebar">
+      <div>
+        <section id="applied-fields" aria-labelledby="fields-heading">
+          <h2 id="fields-heading" class="section-title">1. Applied Computing Fields</h2>
+          <div class="grid-2">
+            <article class="card gold-top">
+              <h3>Disaster Risk Reduction &amp; Early Warning</h3>
+              <p>
+                Weather agencies and local disaster offices use automated rain gauges, satellite maps, and SMS broadcast tools to track typhoons and warn low-lying barangays before floods peak.
+              </p>
+            </article>
 
-    <div class="grid-2">
-      <article class="card">
-        <h3>1. Hardware &amp; Computer Architecture</h3>
-        <p>Learning how the CPU, RAM, storage, and input/output devices actually work together, and how everything inside a computer boils down to binary (1s and 0s).</p>
-        <span class="tag">CPU &amp; Memory</span>
-        <span class="tag">Binary &amp; Hex</span>
-      </article>
+            <article class="card gold-top">
+              <h3>Healthcare &amp; Clinic Record Systems</h3>
+              <p>
+                Hospitals and rural health units use electronic patient records and scheduling databases to track vaccinations, check medicine stocks, and reduce waiting lines.
+              </p>
+            </article>
+          </div>
+        </section>
 
-      <article class="card">
-        <h3>2. Software &amp; Algorithms</h3>
-        <p>Writing clear step-by-step instructions using sequences, if-else conditions, and loops so a computer can solve a task reliably.</p>
-        <span class="tag">Operating Systems</span>
-        <span class="tag">Flowcharts &amp; Logic</span>
-      </article>
+        <section id="emerging-tech" aria-labelledby="emerging-heading">
+          <h2 id="emerging-heading" class="section-title">2. Emerging Technology: IoT Environmental Sensors</h2>
+          <p>
+            Internet of Things (IoT) sensors are small connected devices that measure river levels, rainfall, or soil moisture and send live updates to a dashboard.
+          </p>
+          <div class="table-scroll">
+            <table>
+              <caption>Benefits and Risks of IoT River Monitoring Sensors</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Aspect</th>
+                  <th scope="col">Benefits</th>
+                  <th scope="col">Risks &amp; Challenges</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Community Safety</th>
+                  <td>Gives faster flood warnings so families can evacuate earlier.</td>
+                  <td>False alarms or delayed alerts if sensors are not calibrated.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Connectivity &amp; Power</th>
+                  <td>Runs on small batteries and solar panels in remote riverbanks.</td>
+                  <td>Heavy storm winds or debris can damage hardware and cut signal.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Data Security</th>
+                  <td>Allows disaster officers to view live readings from one screen.</td>
+                  <td>Unsecured devices can be spoofed if default passwords are not changed.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
 
-      <article class="card">
-        <h3>3. Networks &amp; The Internet</h3>
-        <p>Understanding how computers send data to each other using IP addresses, routers, HTTP/HTTPS, and wireless connections like cellular data or Wi-Fi.</p>
-        <span class="tag">IP &amp; Protocols</span>
-        <span class="tag">Web Basics</span>
-      </article>
+        <section id="local-needs" aria-labelledby="local-heading">
+          <h2 id="local-heading" class="section-title">3. Local Need in Nabua, Camarines Sur</h2>
+          <article class="card navy-top">
+            <h3>Problem</h3>
+            <p>
+              During heavy typhoons along the Bicol River basin, residents in flood-prone barangays of Nabua often rely on delayed word-of-mouth updates about rising water levels.
+            </p>
 
-      <article class="card">
-        <h3>4. Data &amp; Responsible Computing</h3>
-        <p>Organizing records neatly in tables, keeping backups, and protecting people's personal details (like names, addresses, and phone numbers) under the Data Privacy Act.</p>
-        <span class="tag">Databases</span>
-        <span class="tag">Data Privacy</span>
-      </article>
+            <h3>Who It Affects</h3>
+            <p>
+              Families living near riverbanks and low-lying farms, tricycle drivers, students commuting to school, and barangay disaster response volunteers.
+            </p>
+
+            <h3>How Computing Could Help</h3>
+            <p>
+              Solar-powered ultrasonic water-level sensors installed on local bridges could send automatic water-height updates to a simple web dashboard and trigger SMS alerts when thresholds are reached.
+            </p>
+
+            <h3>One Honest Limitation</h3>
+            <p>
+              Sensors still need regular cleaning after floods, battery replacement, and local budget support—without maintenance, the system would stop working during the next typhoon season.
+            </p>
+          </article>
+        </section>
+      </div>
+
+      <aside class="sidebar-box" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Sources &amp; References</h2>
+        <ul>
+          <li>
+            <strong>PAGASA:</strong>
+            <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">DOST-PAGASA Flood Forecasting and Warning Services</a>
+          </li>
+          <li>
+            <strong>NIST:</strong>
+            <a href="https://www.nist.gov/itl/applied-cybersecurity/nist-cybersecurity-for-iot-program" target="_blank" rel="noopener noreferrer">NIST Cybersecurity for IoT Program</a>
+          </li>
+          <li>
+            <strong>NDRRMC:</strong>
+            <a href="https://ndrrmc.gov.ph/" target="_blank" rel="noopener noreferrer">National Disaster Risk Reduction and Management Council</a>
+          </li>
+        </ul>
+      </aside>
     </div>
   </main>
 
   <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges (Nabua, Camarines Sur)</p>
+    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
   </footer>
 </body>
 </html>
