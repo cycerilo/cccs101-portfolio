@@ -1,24 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About | Cyrus Daniel R. Cerilo — CCCS 101 E-Portfolio</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Cyrus Daniel R. Cerilo, BSCS 1A student at Camarines Sur Polytechnic Colleges.">
+  <title>About | Cyrus Daniel R. Cerilo</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header>
-    <div class="nav-container">
-      <a href="index.html" class="brand">
-        <span class="brand-title">Cyrus Daniel R. Cerilo</span>
-        <span class="brand-sub">BSCS 1A • CSPC • CCCS 101 E-Portfolio</span>
-      </a>
-      <nav aria-label="Main Navigation">
-        <ul>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-title">Cyrus Daniel R. Cerilo</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active" aria-current="page">About</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="domains.html">Domains</a></li>
           <li><a href="reflections.html">Reflections</a></li>
@@ -29,69 +27,59 @@
   </header>
 
   <main id="main-content">
-    <div class="page-header">
-      <h1>About Me</h1>
-      <p>My background, academic profile, and the computing skills I am building at CSPC.</p>
-    </div>
+    <section class="page-header">
+      <div class="container">
+        <h1>About Me</h1>
+        <p class="lead">First-year Bachelor of Science in Computer Science student building strong foundations in web engineering, logic, and digital ethics.</p>
+      </div>
+    </section>
 
-    <div class="content-with-sidebar">
-      <div>
-        <section class="card gold-top" aria-labelledby="profile-heading">
-          <div class="profile-flex">
-            <img
-              src="assets/images/avatar.png"
-              alt="Illustrated avatar of Cyrus Daniel R. Cerilo wearing glasses with a BSCS 1A badge"
-              width="240"
-              height="240"
-              class="profile-avatar"
-            />
-            <div class="profile-details">
-              <h2 id="profile-heading">Cyrus Daniel R. Cerilo</h2>
-              <p>
-                I am a first-year Bachelor of Science in Computer Science student at Camarines Sur Polytechnic Colleges. Growing up in Nabua, I saw how heavy typhoons affect communities along the Bicol River and how manual paperwork slows down local services. I chose Computer Science to learn how to design clear, reliable software that solves everyday problems responsibly.
-              </p>
-            </div>
-          </div>
-
+    <section class="section">
+      <div class="container profile-flex">
+        <img src="assets/images/avatar.png" alt="Portrait photo of Cyrus Daniel R. Cerilo" width="240" height="240" class="profile-avatar">
+        <div class="profile-details">
+          <h2>Student Profile</h2>
           <dl class="info-list">
-            <dt>Program</dt>
-            <dd>Bachelor of Science in Computer Science (BSCS)</dd>
-            <dt>Year and Section</dt>
-            <dd>1st Year — BSCS 1A</dd>
+            <dt>Full Name</dt>
+            <dd>Cyrus Daniel R. Cerilo</dd>
+            <dt>Program &amp; Section</dt>
+            <dd>Bachelor of Science in Computer Science (BSCS 1A)</dd>
             <dt>Institution</dt>
             <dd>Camarines Sur Polytechnic Colleges (CSPC)</dd>
-            <dt>Hometown</dt>
-            <dd>Nabua, Camarines Sur</dd>
-            <dt>Academic Interests</dt>
-            <dd>Algorithms, Web Standards, IoT Flood Monitoring, and Cybersecurity</dd>
+            <dt>Course</dt>
+            <dd>CCCS 101 — Introduction to Computing</dd>
+            <dt>Academic Focus</dt>
+            <dd>Semantic Web Development, Algorithmic Problem Solving, and Cybersecurity Hygiene</dd>
           </dl>
-        </section>
-
-        <section class="card navy-top card-spaced" aria-labelledby="skills-heading">
-          <h2 id="skills-heading">Technical Skills Developed in CCCS 101</h2>
-          <ul>
-            <li><strong>Semantic HTML5 &amp; Accessible CSS3:</strong> Building multi-page sites with skip links, landmarks, design tokens, and responsive mobile layouts.</li>
-            <li><strong>Computational Thinking:</strong> Breaking problems into sub-tasks using variable dictionaries, pseudocode, flowcharts, and step-by-step trace tables.</li>
-            <li><strong>Version Control with Git &amp; GitHub:</strong> Tracking edits with conventional commits, tagging releases, and deploying via GitHub Pages.</li>
-            <li><strong>Computing Fundamentals:</strong> Mapping hardware generations, binary/hexadecimal number systems, and ACM/IEEE computing disciplines.</li>
-          </ul>
-        </section>
+        </div>
       </div>
+    </section>
 
-      <aside class="sidebar-box" aria-labelledby="goals-heading">
-        <h2 id="goals-heading">Quick Facts &amp; Goals</h2>
-        <ul>
-          <li><strong>Course:</strong> CCCS 101 — Introduction to Computing</li>
-          <li><strong>Next Goal:</strong> Apply structured programming logic in C and Python courses next semester.</li>
-          <li><strong>Community Focus:</strong> Build lightweight web and sensor tools tailored for Rinconada towns.</li>
-          <li><strong>Coding Habit:</strong> Validate HTML/CSS and test layouts on 320 px mobile screens before publishing.</li>
-        </ul>
-      </aside>
-    </div>
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Core Computing Skills</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Web Foundations</h3>
+            <p>Structuring accessible, W3C-compliant pages with semantic HTML5 and building responsive layouts using modern CSS Grid and Flexbox.</p>
+          </article>
+          <article class="card">
+            <h3>Algorithmic Thinking</h3>
+            <p>Decomposing real-world workflows—such as utility billing and flood risk monitoring—into clear pseudocode and structured flowcharts.</p>
+          </article>
+          <article class="card">
+            <h3>Version Control &amp; QA</h3>
+            <p>Managing incremental code updates with Git and GitHub, conducting peer reviews, and auditing interfaces for accessibility and mobile responsiveness.</p>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 <span>Cyrus Daniel R. Cerilo</span> | BSCS 1A — Camarines Sur Polytechnic Colleges</p>
+    </div>
   </footer>
 </body>
 </html>
