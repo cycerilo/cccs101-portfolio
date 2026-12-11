@@ -10,6 +10,7 @@
   --color-text: #222222;
   --color-muted: #555555;
   --color-border: #d0d7de;
+  --radius: 6px;
   --max-width: 1000px;
 }
 
@@ -146,7 +147,7 @@ main {
   background-color: var(--color-primary);
   color: var(--color-surface);
   padding: 28px 24px;
-  border-radius: 8px;
+  border-radius: var(--radius);
   border-left: 6px solid var(--color-accent);
   margin-bottom: 24px;
 }
@@ -178,7 +179,7 @@ main {
   border: 1px solid var(--color-border);
   border-left: 5px solid var(--color-primary);
   padding: 18px 20px;
-  border-radius: 6px;
+  border-radius: var(--radius);
   margin-bottom: 24px;
 }
 
@@ -218,7 +219,7 @@ main {
   min-width: 0;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 6px;
+  border-radius: var(--radius);
   padding: 18px;
 }
 
@@ -265,7 +266,7 @@ figure {
   padding: 10px;
   background-color: var(--color-bg);
   border: 1px solid var(--color-border);
-  border-radius: 6px;
+  border-radius: var(--radius);
 }
 
 figcaption {
@@ -279,7 +280,7 @@ pre {
   background-color: var(--color-primary-dark);
   color: #f8fafc;
   padding: 14px;
-  border-radius: 6px;
+  border-radius: var(--radius);
   overflow-x: auto;
   font-size: 0.85rem;
   line-height: 1.5;
@@ -327,7 +328,7 @@ code {
 .table-scroll {
   overflow-x: auto;
   border: 1px solid var(--color-border);
-  border-radius: 6px;
+  border-radius: var(--radius);
   background-color: var(--color-surface);
   margin: 14px 0;
 }
@@ -376,7 +377,7 @@ tbody th {
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-left: 5px solid var(--color-primary);
-  border-radius: 6px;
+  border-radius: var(--radius);
   padding: 18px;
   margin-bottom: 18px;
 }
@@ -390,7 +391,7 @@ aside.sidebar-box {
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-top: 4px solid var(--color-primary);
-  border-radius: 6px;
+  border-radius: var(--radius);
   padding: 18px;
 }
 
@@ -409,8 +410,13 @@ aside.sidebar-box h2 {
 }
 
 .profile-avatar {
-  flex: 0 0 160px;
-  border-radius: 10px;
+  flex: 0 0 150px;
+  width: 150px;
+  height: 150px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
   border: 3px solid var(--color-accent);
 }
 
@@ -472,6 +478,13 @@ dl.info-list dd {
   font: inherit;
 }
 
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--color-primary);
+  outline: 3px solid var(--color-accent);
+  outline-offset: 1px;
+}
+
 /* Footer */
 footer {
   background-color: var(--color-primary-dark);
@@ -513,12 +526,27 @@ footer span {
     grid-template-columns: 1fr;
   }
 }
-.profile-avatar {
-  width: 150px;
-  height: 150px;
-  max-width: 100%;
-  object-fit: cover;
-  object-position: center top;
-  border-radius: 50%;
-  border: 3px solid var(--color-accent, #f4c430);
+
+@media (max-width: 600px) {
+  .hero h1,
+  .page-header h1 {
+    font-size: clamp(1.3rem, 5vw, 1.55rem);
+  }
+
+  .section-title,
+  .card h2,
+  aside.sidebar-box h2 {
+    font-size: clamp(1.1rem, 4.2vw, 1.3rem);
+  }
+
+  .card h3,
+  .reflection h3 {
+    font-size: 1.05rem;
+  }
+
+  main section + section,
+  .card + .card,
+  .reflection + .reflection {
+    margin-top: 1.25rem;
+  }
 }
